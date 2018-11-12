@@ -13,3 +13,4 @@ Some list of topics I should write something about:
 - home automation: modbridge
 - home automation: unipoll
 - drf: unit testing
+- django + docker boilerplate setup
